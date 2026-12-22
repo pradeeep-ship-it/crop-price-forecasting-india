@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "project.tar.gz.b64"
+      - ".github/workflows/bootstrap.yml"
 permissions:
   contents: write
 jobs:
@@ -16,7 +17,8 @@ jobs:
           base64 -d project.tar.gz.b64 > /tmp/project.tar.gz
           echo "1c97813f044f07b67152c441594834828746cbedc6a444170e5accfd0d03c956  /tmp/project.tar.gz" | sha256sum -c -
           tar -xzf /tmp/project.tar.gz
-          rm -f project.tar.gz.b64 .github/workflows/bootstrap.yml
+          mv .github/workflows/ci.yml ci-workflow.yml
+          rm -f project.tar.gz.b64
           git config user.name "Pradeep Kumar Yadav"
           git config user.email "py0096646@gmail.com"
           git add -A
