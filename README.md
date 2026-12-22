@@ -15,10 +15,11 @@ transport, and spoilage costs. The interface supports **English and Hindi**.
 > crop (see [Data freshness](#data-freshness-read-this-first)). Every forecast
 > in the API/UI carries its `data_as_of` / origin date.
 
-<!-- TODO after deployment: replace with the live links.
-**Live demo:** https://<your-app>.vercel.app
-**API docs:** https://<your-api>.onrender.com/docs
--->
+**Live demo:** https://crop-price-forecasting-india.vercel.app
+**API docs:** https://fasal-bhav-api.onrender.com/docs
+
+> Deployed on free tiers (Vercel + Render + Neon), so the first load after
+>  idle can take about a minute while the API wakes up.
 
 ## Features
 
