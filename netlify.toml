@@ -1,0 +1,14 @@
+# Netlify alternative for the frontend (choose Vercel OR Netlify).
+# Set VITE_API_BASE_URL in Netlify site environment variables before deploying.
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

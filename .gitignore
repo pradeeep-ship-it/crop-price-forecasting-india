@@ -1,0 +1,60 @@
+# Secrets — never commit real keys or connection strings
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / frontend build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local databases (production data is seeded from backend/seed/*.jsonl.gz)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Raw and processed data — too large for git; see docs/data-audit.md.
+# The compact, attributed production seed under backend/seed/ IS committed.
+data/raw/
+data/processed/
+ml/data/
+
+# Model artefacts — retrain with ml/src/run_pipeline.py.
+# Metrics/feature-importance CSV+JSON under ml/models/ ARE committed.
+*.joblib
+*.pkl
+*.pickle
+
+# Logs, OS, editors
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Deployment tooling state
+.vercel/
+.netlify/
+.render/

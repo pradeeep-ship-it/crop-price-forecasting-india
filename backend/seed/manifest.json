@@ -1,0 +1,62 @@
+{
+  "format": "base64-gzip-json-lines-v2",
+  "exported_at_utc": "2026-12-21T18:36:37.408871+00:00",
+  "tables": {
+    "states": {
+      "file": "states.jsonl.gz.b64",
+      "rows": 4,
+      "bytes": 190,
+      "encoded_bytes": 260,
+      "sha256": "b50fe4e316ca1024eb5893c2ec34f1faf80589617c33fbc3f814006431e0f40e"
+    },
+    "districts": {
+      "file": "districts.jsonl.gz.b64",
+      "rows": 28,
+      "bytes": 666,
+      "encoded_bytes": 900,
+      "sha256": "3b1109fe4a07b2ae4017e8a8276bb20af1f85c3e4fad788fb3cba8dd48adab70"
+    },
+    "markets": {
+      "file": "markets.jsonl.gz.b64",
+      "rows": 36,
+      "bytes": 1069,
+      "encoded_bytes": 1447,
+      "sha256": "aa95e839fd425fa5e60f48da84bc665346604acbeed6f8524eac3fd191fc14f2"
+    },
+    "crops": {
+      "file": "crops.jsonl.gz.b64",
+      "rows": 5,
+      "bytes": 233,
+      "encoded_bytes": 317,
+      "sha256": "968dd640f0ec770caadf71358f35456a047352f0bee8a6452a3b8474268e0674"
+    },
+    "daily_prices": {
+      "file": "daily_prices.jsonl.gz.b64",
+      "rows": 53704,
+      "bytes": 561886,
+      "encoded_bytes": 759042,
+      "sha256": "e3418001603f8558bf352546b4142f4699c9d7a0d93723c67abf6b8546964790"
+    },
+    "daily_weather": {
+      "file": "daily_weather.jsonl.gz.b64",
+      "rows": 91044,
+      "bytes": 1748423,
+      "encoded_bytes": 2361907,
+      "sha256": "ab96d0d8b884dc91665c879cba8f3d2652b4c5de1c11097a1c5ccbe4a59e7280"
+    },
+    "forecasts": {
+      "file": "forecasts.jsonl.gz.b64",
+      "rows": 153,
+      "bytes": 3796,
+      "encoded_bytes": 5131,
+      "sha256": "b530f9c1ba2e7aba8c0d0e5816c5cadb333a9f44fd4a72b69400ca91ad77db07"
+    },
+    "model_metrics": {
+      "file": "model_metrics.jsonl.gz.b64",
+      "rows": 54,
+      "bytes": 2603,
+      "encoded_bytes": 3518,
+      "sha256": "57ed9eec027606c404bc844dc145bd74387d72d49af740be5eedb65ee22010e6"
+    }
+  }
+}

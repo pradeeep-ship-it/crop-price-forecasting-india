@@ -1,0 +1,8 @@
+# Runtime API dependencies only. ML training dependencies live in
+# ml/requirements.txt so free-tier backend builds stay small and fast.
+fastapi
+uvicorn[standard]
+pydantic-settings
+SQLAlchemy
+psycopg[binary]
+python-dotenv

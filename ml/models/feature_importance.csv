@@ -1,0 +1,382 @@
+feature,importance,horizon_days
+is_rabi,0.062175803,7
+roll_mean_7_vs_current,0.057623174,7
+lag1_vs_current,0.051179834,7
+temp_max_mean_90d,0.040034432,7
+is_kharif,0.031053152,7
+series_id_Potato|Punjab|Tarntaran|Patti,0.0269504,7
+dayofyear_cos,0.021523103,7
+lag7_vs_current,0.018712647,7
+month_cos,0.018282516,7
+heat_days_90d,0.017519271,7
+rainy_days_90d,0.017462509,7
+roll_mean_14_vs_current,0.017288188,7
+pct_change_7d,0.016874393,7
+price_vs_roll30,0.015510945,7
+roll_cv_30,0.015015401,7
+rain_sum_30d,0.01486888,7
+pct_change_14d,0.014714632,7
+temp_mean_7d,0.014693795,7
+pct_change_30d,0.01467066,7
+crop_Onion,0.014568319,7
+observed_share_30d,0.014486298,7
+state_Punjab,0.014344928,7
+series_id_Onion|Haryana|Hissar|Hansi,0.014151568,7
+series_id_Potato|Punjab|Bhatinda|Bhagta Bhai Ka,0.014094687,7
+lag30_vs_current,0.013882861,7
+lag14_vs_current,0.013874354,7
+month,0.01376621,7
+temp_anomaly_90d,0.013743032,7
+lag364_vs_current,0.013190575,7
+humidity_mean_90d,0.012883949,7
+temp_max_mean_30d,0.012876981,7
+roll_cv_90,0.012782119,7
+temp_mean_30d_lag90,0.012725488,7
+roll_cv_7,0.012319826,7
+pct_change_90d,0.012113645,7
+rain_sum_30d_lag30,0.011692257,7
+dayofyear_sin,0.0116641745,7
+crop_Potato,0.011154239,7
+temp_min_c,0.010908023,7
+temp_mean_30d,0.010901506,7
+year,0.010694847,7
+roll_mean_30_vs_current,0.010687731,7
+heavy_rain_days_90d,0.010643118,7
+heat_days_30d,0.010615878,7
+temp_max_mean_7d,0.010364327,7
+lag90_vs_current,0.010330961,7
+rain_anomaly_7d,0.010120071,7
+roll_mean_90_vs_current,0.009923496,7
+weekofyear,0.009617248,7
+series_id_Onion|Punjab|Tarntaran|Patti,0.0095625045,7
+roll_cv_14,0.00932388,7
+temp_mean_30d_lag30,0.009157617,7
+rain_anomaly_30d,0.008420642,7
+rainy_days_7d,0.00832969,7
+temp_anomaly_30d,0.008262371,7
+rain_sum_30d_lag90,0.008116085,7
+temp_anomaly_7d,0.007962843,7
+temp_mean_90d,0.0077149523,7
+series_id_Onion|Haryana|Mahendragarh-Narnaul|Narnaul,0.007688934,7
+humidity_mean_30d,0.007609945,7
+rain_anomaly_90d,0.0074858116,7
+rain_sum_90d,0.0071866675,7
+temp_max_c,0.006516623,7
+rain_sum_7d,0.006502088,7
+humidity_mean_7d,0.0063413675,7
+series_id_Onion|Uttar Pradesh|Bulandshahar|Gulavati,0.0053772107,7
+month_sin,0.0048398417,7
+"series_id_Paddy|Haryana|Sirsa|New Grain Market , Sirsa",0.0036672615,7
+series_id_Paddy|Haryana|Hissar|Hansi,0.0032007277,7
+series_id_Paddy|Haryana|Sirsa|Ellanabad,0.002909469,7
+rainy_days_30d,0.0025470152,7
+is_zaid,0.0,7
+heavy_rain_days_30d,0.0,7
+heat_days_7d,0.0,7
+heavy_rain_days_7d,0.0,7
+days_since_prev_obs,0.0,7
+crop_Paddy,0.0,7
+state_Bihar,0.0,7
+crop_Wheat,0.0,7
+series_id_Mustard|Haryana|Sirsa|Ellanabad,0.0,7
+series_id_Mustard|Haryana|Hissar|Hissar,0.0,7
+series_id_Mustard|Haryana|Hissar|Adampur,0.0,7
+state_Uttar Pradesh,0.0,7
+series_id_Mustard|Uttar Pradesh|Kanpur Dehat|Pukharayan,0.0,7
+series_id_Mustard|Punjab|Fazilka|Abohar,0.0,7
+series_id_Mustard|Uttar Pradesh|Jaunpur|Mugrabaadshahpur,0.0,7
+series_id_Mustard|Uttar Pradesh|Auraiya|Auraiya,0.0,7
+series_id_Onion|Bihar|Sheohar|Sheohar,0.0,7
+series_id_Onion|Bihar|Samastipur|Tajpur,0.0,7
+series_id_Onion|Bihar|Banka|Barahat,0.0,7
+state_Haryana,0.0,7
+is_winter,0.0,7
+is_summer,0.0,7
+crop_Mustard,0.0,7
+is_monsoon,0.0,7
+series_id_Onion|Uttar Pradesh|Sambhal|Sambhal,0.0,7
+series_id_Onion|Uttar Pradesh|Pillibhit|Pilibhit,0.0,7
+series_id_Onion|Punjab|Bhatinda|Bhagta Bhai Ka,0.0,7
+series_id_Onion|Punjab|Mohali|Dera Bassi,0.0,7
+series_id_Onion|Haryana|Panchkula|Barwala,0.0,7
+series_id_Paddy|Punjab|Mansa|Bhikhi,0.0,7
+series_id_Paddy|Punjab|Fazilka|Jalalabad,0.0,7
+series_id_Paddy|Bihar|Sheikhpura|Shekhpura,0.0,7
+series_id_Paddy|Uttar Pradesh|Raebarelli|Lalganj,0.0,7
+series_id_Paddy|Uttar Pradesh|Raebarelli|Raibareilly,0.0,7
+series_id_Potato|Bihar|Bhojpur|Aarah,0.0,7
+series_id_Potato|Bihar|Rohtas|Natwar,0.0,7
+series_id_Potato|Bihar|Sheohar|Sheohar,0.0,7
+series_id_Potato|Haryana|Mahendragarh-Narnaul|Narnaul,0.0,7
+series_id_Paddy|Punjab|Mohali|Kharar,0.0,7
+series_id_Paddy|Uttar Pradesh|Balrampur|Tulsipur,0.0,7
+series_id_Potato|Haryana|Sonipat|Ganaur,0.0,7
+series_id_Potato|Haryana|Panchkula|Barwala,0.0,7
+series_id_Potato|Punjab|Mohali|Dera Bassi,0.0,7
+series_id_Potato|Uttar Pradesh|Balrampur|Tulsipur,0.0,7
+series_id_Potato|Uttar Pradesh|Pillibhit|Pilibhit,0.0,7
+series_id_Potato|Uttar Pradesh|Sambhal|Sambhal,0.0,7
+series_id_Wheat|Bihar|Muzaffarpur|Muzaffarpur,0.0,7
+series_id_Wheat|Haryana|Mahendragarh-Narnaul|Khanina,0.0,7
+"series_id_Wheat|Haryana|Sirsa|New Grain Market , Sirsa",0.0,7
+"series_id_Wheat|Haryana|Sonipat|New Grain Market , Sonipat",0.0,7
+series_id_Wheat|Punjab|Fazilka|Abohar,0.0,7
+series_id_Wheat|Punjab|Nawanshahr|Nawanshahar,0.0,7
+series_id_Wheat|Punjab|Sangrur|Amargarh,0.0,7
+series_id_Wheat|Uttar Pradesh|Pratapgarh|Pratapgarh,0.0,7
+series_id_Wheat|Uttar Pradesh|Raebarelli|Lalganj,0.0,7
+series_id_Wheat|Uttar Pradesh|Raebarelli|Raibareilly,0.0,7
+is_rabi,0.108816124,14
+roll_mean_7_vs_current,0.040209223,14
+temp_mean_30d,0.03135111,14
+lag1_vs_current,0.02948522,14
+month_cos,0.027776876,14
+dayofyear_cos,0.026944408,14
+crop_Onion,0.025967991,14
+crop_Potato,0.022600368,14
+state_Haryana,0.022587085,14
+state_Uttar Pradesh,0.021982566,14
+heat_days_30d,0.021032702,14
+roll_mean_14_vs_current,0.019759266,14
+roll_mean_30_vs_current,0.019311532,14
+lag364_vs_current,0.0181591,14
+pct_change_30d,0.016093986,14
+state_Punjab,0.015741188,14
+is_kharif,0.015632546,14
+temp_max_mean_90d,0.015004219,14
+month,0.014360553,14
+temp_mean_30d_lag90,0.014068443,14
+price_vs_roll30,0.013738265,14
+series_id_Onion|Haryana|Hissar|Hansi,0.01340609,14
+rainy_days_90d,0.01321914,14
+heavy_rain_days_90d,0.012238031,14
+series_id_Onion|Punjab|Mohali|Dera Bassi,0.012124478,14
+year,0.012064352,14
+roll_mean_90_vs_current,0.011686003,14
+temp_anomaly_90d,0.011653005,14
+roll_cv_90,0.011623418,14
+dayofyear_sin,0.011184926,14
+lag90_vs_current,0.011181018,14
+lag7_vs_current,0.010844102,14
+humidity_mean_90d,0.010711343,14
+temp_max_mean_7d,0.010651035,14
+crop_Wheat,0.010509823,14
+temp_max_mean_30d,0.010291295,14
+roll_cv_30,0.010250876,14
+pct_change_90d,0.010026772,14
+rain_sum_30d_lag90,0.009753854,14
+weekofyear,0.009649505,14
+temp_mean_30d_lag30,0.009495217,14
+lag30_vs_current,0.00940854,14
+pct_change_14d,0.009367933,14
+series_id_Potato|Punjab|Bhatinda|Bhagta Bhai Ka,0.009150549,14
+series_id_Onion|Haryana|Panchkula|Barwala,0.00899733,14
+rain_sum_30d_lag30,0.008891194,14
+roll_cv_14,0.00889084,14
+temp_mean_7d,0.008703908,14
+series_id_Potato|Uttar Pradesh|Sambhal|Sambhal,0.008457162,14
+heat_days_90d,0.00820415,14
+rainy_days_30d,0.008079827,14
+temp_mean_90d,0.008005738,14
+series_id_Potato|Punjab|Tarntaran|Patti,0.008005163,14
+heat_days_7d,0.00750966,14
+temp_max_c,0.006981431,14
+temp_anomaly_7d,0.0064248275,14
+month_sin,0.0064135767,14
+observed_share_30d,0.006327232,14
+rain_sum_30d,0.0061872858,14
+series_id_Onion|Haryana|Mahendragarh-Narnaul|Narnaul,0.0061586304,14
+humidity_mean_7d,0.0060593984,14
+humidity_mean_30d,0.0059476187,14
+rain_anomaly_90d,0.0058849286,14
+rain_sum_90d,0.0055052624,14
+series_id_Potato|Bihar|Bhojpur|Aarah,0.0054790457,14
+roll_cv_7,0.005428267,14
+rain_sum_7d,0.005296725,14
+series_id_Potato|Haryana|Sonipat|Ganaur,0.005264041,14
+pct_change_7d,0.0049438877,14
+temp_anomaly_30d,0.0047281035,14
+lag14_vs_current,0.0046910886,14
+rain_anomaly_30d,0.0045189257,14
+"series_id_Paddy|Haryana|Sirsa|New Grain Market , Sirsa",0.004406404,14
+rain_anomaly_7d,0.004265852,14
+series_id_Onion|Punjab|Tarntaran|Patti,0.004122058,14
+series_id_Paddy|Haryana|Hissar|Hansi,0.0030596552,14
+series_id_Onion|Bihar|Banka|Barahat,0.003044465,14
+series_id_Paddy|Haryana|Sirsa|Ellanabad,0.0026077759,14
+temp_min_c,0.0009126307,14
+days_since_prev_obs,0.00048181272,14
+heavy_rain_days_30d,0.0,14
+rainy_days_7d,0.0,14
+heavy_rain_days_7d,0.0,14
+is_zaid,0.0,14
+is_summer,0.0,14
+series_id_Mustard|Punjab|Fazilka|Abohar,0.0,14
+series_id_Mustard|Uttar Pradesh|Auraiya|Auraiya,0.0,14
+series_id_Mustard|Haryana|Sirsa|Ellanabad,0.0,14
+series_id_Mustard|Haryana|Hissar|Hissar,0.0,14
+series_id_Mustard|Haryana|Hissar|Adampur,0.0,14
+state_Bihar,0.0,14
+is_winter,0.0,14
+crop_Mustard,0.0,14
+crop_Paddy,0.0,14
+is_monsoon,0.0,14
+series_id_Onion|Uttar Pradesh|Sambhal|Sambhal,0.0,14
+series_id_Onion|Uttar Pradesh|Pillibhit|Pilibhit,0.0,14
+series_id_Onion|Uttar Pradesh|Bulandshahar|Gulavati,0.0,14
+series_id_Onion|Punjab|Bhatinda|Bhagta Bhai Ka,0.0,14
+series_id_Mustard|Uttar Pradesh|Kanpur Dehat|Pukharayan,0.0,14
+series_id_Mustard|Uttar Pradesh|Jaunpur|Mugrabaadshahpur,0.0,14
+series_id_Onion|Bihar|Samastipur|Tajpur,0.0,14
+series_id_Onion|Bihar|Sheohar|Sheohar,0.0,14
+series_id_Paddy|Uttar Pradesh|Balrampur|Tulsipur,0.0,14
+series_id_Paddy|Punjab|Mohali|Kharar,0.0,14
+series_id_Paddy|Uttar Pradesh|Raebarelli|Raibareilly,0.0,14
+series_id_Paddy|Uttar Pradesh|Raebarelli|Lalganj,0.0,14
+series_id_Potato|Bihar|Rohtas|Natwar,0.0,14
+series_id_Paddy|Punjab|Mansa|Bhikhi,0.0,14
+series_id_Paddy|Punjab|Fazilka|Jalalabad,0.0,14
+series_id_Paddy|Bihar|Sheikhpura|Shekhpura,0.0,14
+series_id_Potato|Haryana|Panchkula|Barwala,0.0,14
+series_id_Potato|Haryana|Mahendragarh-Narnaul|Narnaul,0.0,14
+series_id_Potato|Bihar|Sheohar|Sheohar,0.0,14
+series_id_Potato|Punjab|Mohali|Dera Bassi,0.0,14
+series_id_Potato|Uttar Pradesh|Balrampur|Tulsipur,0.0,14
+series_id_Potato|Uttar Pradesh|Pillibhit|Pilibhit,0.0,14
+series_id_Wheat|Bihar|Muzaffarpur|Muzaffarpur,0.0,14
+series_id_Wheat|Haryana|Mahendragarh-Narnaul|Khanina,0.0,14
+"series_id_Wheat|Haryana|Sirsa|New Grain Market , Sirsa",0.0,14
+"series_id_Wheat|Haryana|Sonipat|New Grain Market , Sonipat",0.0,14
+series_id_Wheat|Punjab|Fazilka|Abohar,0.0,14
+series_id_Wheat|Punjab|Nawanshahr|Nawanshahar,0.0,14
+series_id_Wheat|Punjab|Sangrur|Amargarh,0.0,14
+series_id_Wheat|Uttar Pradesh|Pratapgarh|Pratapgarh,0.0,14
+series_id_Wheat|Uttar Pradesh|Raebarelli|Lalganj,0.0,14
+series_id_Wheat|Uttar Pradesh|Raebarelli|Raibareilly,0.0,14
+is_rabi,0.07582981,30
+temp_mean_30d,0.06319683,30
+month_cos,0.056134798,30
+state_Uttar Pradesh,0.044716235,30
+crop_Wheat,0.032834828,30
+crop_Onion,0.032117885,30
+roll_mean_7_vs_current,0.031918824,30
+series_id_Onion|Haryana|Hissar|Hansi,0.025947023,30
+heat_days_7d,0.023816263,30
+heat_days_30d,0.022074804,30
+crop_Potato,0.021757072,30
+roll_mean_90_vs_current,0.021677382,30
+pct_change_90d,0.02013941,30
+lag364_vs_current,0.020060305,30
+roll_mean_30_vs_current,0.019207204,30
+dayofyear_sin,0.01641167,30
+weekofyear,0.015257103,30
+roll_mean_14_vs_current,0.014661163,30
+state_Punjab,0.014513262,30
+temp_mean_30d_lag30,0.014112917,30
+temp_anomaly_90d,0.014073034,30
+lag90_vs_current,0.014034597,30
+lag1_vs_current,0.012962146,30
+is_zaid,0.01293998,30
+dayofyear_cos,0.011831973,30
+heat_days_90d,0.0114828935,30
+series_id_Onion|Punjab|Tarntaran|Patti,0.011452417,30
+humidity_mean_30d,0.011413227,30
+temp_mean_30d_lag90,0.0112119485,30
+roll_cv_30,0.011014029,30
+roll_cv_90,0.010711542,30
+temp_mean_7d,0.010677546,30
+rain_sum_30d_lag90,0.010505146,30
+year,0.010283785,30
+series_id_Onion|Haryana|Mahendragarh-Narnaul|Narnaul,0.009852137,30
+lag7_vs_current,0.009685039,30
+temp_max_mean_7d,0.009317644,30
+series_id_Potato|Punjab|Tarntaran|Patti,0.009306734,30
+humidity_mean_90d,0.008846804,30
+month,0.008842039,30
+state_Haryana,0.008735568,30
+temp_max_mean_30d,0.008637272,30
+temp_max_mean_90d,0.007854267,30
+price_vs_roll30,0.007254545,30
+month_sin,0.007013824,30
+lag14_vs_current,0.0069607683,30
+rain_anomaly_90d,0.0066349874,30
+heavy_rain_days_90d,0.006253616,30
+series_id_Onion|Bihar|Banka|Barahat,0.006077979,30
+series_id_Potato|Uttar Pradesh|Sambhal|Sambhal,0.006047459,30
+pct_change_14d,0.0060309493,30
+temp_max_c,0.0059116995,30
+observed_share_30d,0.0056194817,30
+series_id_Potato|Bihar|Bhojpur|Aarah,0.0053503173,30
+series_id_Potato|Uttar Pradesh|Pillibhit|Pilibhit,0.0051625636,30
+series_id_Potato|Punjab|Bhatinda|Bhagta Bhai Ka,0.0051531396,30
+temp_anomaly_30d,0.0050959205,30
+rainy_days_30d,0.004777605,30
+pct_change_30d,0.004703164,30
+temp_mean_90d,0.004667976,30
+temp_min_c,0.0044910964,30
+roll_cv_7,0.0043683704,30
+rain_sum_30d,0.004112937,30
+humidity_mean_7d,0.0040044743,30
+lag30_vs_current,0.003977111,30
+rainy_days_90d,0.0038728965,30
+rain_sum_90d,0.0038304112,30
+series_id_Paddy|Haryana|Hissar|Hansi,0.0037084925,30
+rain_sum_30d_lag30,0.003622058,30
+rain_anomaly_7d,0.0033968324,30
+series_id_Paddy|Haryana|Sirsa|Ellanabad,0.0031768829,30
+series_id_Potato|Punjab|Mohali|Dera Bassi,0.0030656233,30
+"series_id_Paddy|Haryana|Sirsa|New Grain Market , Sirsa",0.0030381824,30
+series_id_Potato|Haryana|Mahendragarh-Narnaul|Narnaul,0.0029898004,30
+roll_cv_14,0.0027735617,30
+days_since_prev_obs,0.002746991,30
+rain_anomaly_30d,0.0026149645,30
+rain_sum_7d,0.0023200267,30
+pct_change_7d,0.0018591905,30
+state_Bihar,0.0018179044,30
+temp_anomaly_7d,0.0017935932,30
+series_id_Potato|Haryana|Sonipat|Ganaur,0.00095937564,30
+series_id_Potato|Haryana|Panchkula|Barwala,0.0006866619,30
+is_kharif,0.0,30
+heavy_rain_days_30d,0.0,30
+rainy_days_7d,0.0,30
+heavy_rain_days_7d,0.0,30
+series_id_Mustard|Haryana|Sirsa|Ellanabad,0.0,30
+series_id_Mustard|Haryana|Hissar|Hissar,0.0,30
+series_id_Mustard|Haryana|Hissar|Adampur,0.0,30
+is_monsoon,0.0,30
+crop_Paddy,0.0,30
+crop_Mustard,0.0,30
+is_summer,0.0,30
+is_winter,0.0,30
+series_id_Onion|Uttar Pradesh|Sambhal|Sambhal,0.0,30
+series_id_Onion|Uttar Pradesh|Pillibhit|Pilibhit,0.0,30
+series_id_Onion|Uttar Pradesh|Bulandshahar|Gulavati,0.0,30
+series_id_Onion|Punjab|Mohali|Dera Bassi,0.0,30
+series_id_Onion|Haryana|Panchkula|Barwala,0.0,30
+series_id_Onion|Punjab|Bhatinda|Bhagta Bhai Ka,0.0,30
+series_id_Onion|Bihar|Samastipur|Tajpur,0.0,30
+series_id_Onion|Bihar|Sheohar|Sheohar,0.0,30
+series_id_Mustard|Uttar Pradesh|Auraiya|Auraiya,0.0,30
+series_id_Mustard|Punjab|Fazilka|Abohar,0.0,30
+series_id_Mustard|Uttar Pradesh|Jaunpur|Mugrabaadshahpur,0.0,30
+series_id_Mustard|Uttar Pradesh|Kanpur Dehat|Pukharayan,0.0,30
+series_id_Paddy|Uttar Pradesh|Balrampur|Tulsipur,0.0,30
+series_id_Paddy|Punjab|Mohali|Kharar,0.0,30
+series_id_Paddy|Punjab|Mansa|Bhikhi,0.0,30
+series_id_Paddy|Bihar|Sheikhpura|Shekhpura,0.0,30
+series_id_Potato|Bihar|Sheohar|Sheohar,0.0,30
+series_id_Paddy|Uttar Pradesh|Raebarelli|Lalganj,0.0,30
+series_id_Paddy|Uttar Pradesh|Raebarelli|Raibareilly,0.0,30
+series_id_Potato|Bihar|Rohtas|Natwar,0.0,30
+series_id_Paddy|Punjab|Fazilka|Jalalabad,0.0,30
+series_id_Potato|Uttar Pradesh|Balrampur|Tulsipur,0.0,30
+series_id_Wheat|Bihar|Muzaffarpur|Muzaffarpur,0.0,30
+series_id_Wheat|Haryana|Mahendragarh-Narnaul|Khanina,0.0,30
+"series_id_Wheat|Haryana|Sirsa|New Grain Market , Sirsa",0.0,30
+"series_id_Wheat|Haryana|Sonipat|New Grain Market , Sonipat",0.0,30
+series_id_Wheat|Punjab|Fazilka|Abohar,0.0,30
+series_id_Wheat|Punjab|Nawanshahr|Nawanshahar,0.0,30
+series_id_Wheat|Punjab|Sangrur|Amargarh,0.0,30
+series_id_Wheat|Uttar Pradesh|Pratapgarh|Pratapgarh,0.0,30
+series_id_Wheat|Uttar Pradesh|Raebarelli|Lalganj,0.0,30
+series_id_Wheat|Uttar Pradesh|Raebarelli|Raibareilly,0.0,30

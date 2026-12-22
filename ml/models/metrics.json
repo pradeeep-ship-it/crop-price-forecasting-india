@@ -1,0 +1,502 @@
+{
+  "model_version": "xgb-blend-v1",
+  "backtest_folds": [
+    "2024-07-01..2024-09-30",
+    "2025-01-01..2025-03-31",
+    "2025-06-01..2025-08-31"
+  ],
+  "pooled_metrics": [
+    {
+      "horizon_days": 7,
+      "crop": "ALL",
+      "model": "naive",
+      "mae": 124.318,
+      "rmse": 238.71,
+      "mape_percent": 6.336,
+      "n": 8753
+    },
+    {
+      "horizon_days": 7,
+      "crop": "ALL",
+      "model": "seasonal_naive",
+      "mae": 691.509,
+      "rmse": 926.833,
+      "mape_percent": 32.696,
+      "n": 8753
+    },
+    {
+      "horizon_days": 7,
+      "crop": "ALL",
+      "model": "xgboost_blend",
+      "mae": 125.571,
+      "rmse": 228.594,
+      "mape_percent": 6.36,
+      "n": 8753
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Mustard",
+      "model": "naive",
+      "mae": 108.489,
+      "rmse": 179.764,
+      "mape_percent": 1.801,
+      "n": 1008
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Mustard",
+      "model": "seasonal_naive",
+      "mae": 720.68,
+      "rmse": 878.216,
+      "mape_percent": 11.48,
+      "n": 1008
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Mustard",
+      "model": "xgboost_blend",
+      "mae": 107.834,
+      "rmse": 170.467,
+      "mape_percent": 1.803,
+      "n": 1008
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Onion",
+      "model": "naive",
+      "mae": 192.432,
+      "rmse": 330.052,
+      "mape_percent": 7.95,
+      "n": 2958
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Onion",
+      "model": "seasonal_naive",
+      "mae": 1021.508,
+      "rmse": 1251.74,
+      "mape_percent": 42.105,
+      "n": 2958
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Onion",
+      "model": "xgboost_blend",
+      "mae": 192.507,
+      "rmse": 317.355,
+      "mape_percent": 7.924,
+      "n": 2958
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Paddy",
+      "model": "naive",
+      "mae": 56.589,
+      "rmse": 164.278,
+      "mape_percent": 1.998,
+      "n": 907
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Paddy",
+      "model": "seasonal_naive",
+      "mae": 231.203,
+      "rmse": 373.066,
+      "mape_percent": 8.887,
+      "n": 907
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Paddy",
+      "model": "xgboost_blend",
+      "mae": 60.219,
+      "rmse": 157.872,
+      "mape_percent": 2.177,
+      "n": 907
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Potato",
+      "model": "naive",
+      "mae": 111.883,
+      "rmse": 198.364,
+      "mape_percent": 9.28,
+      "n": 2924
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Potato",
+      "model": "seasonal_naive",
+      "mae": 647.396,
+      "rmse": 809.771,
+      "mape_percent": 45.998,
+      "n": 2924
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Potato",
+      "model": "xgboost_blend",
+      "mae": 113.071,
+      "rmse": 187.69,
+      "mape_percent": 9.261,
+      "n": 2924
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Wheat",
+      "model": "naive",
+      "mae": 32.543,
+      "rmse": 68.12,
+      "mape_percent": 1.238,
+      "n": 956
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Wheat",
+      "model": "seasonal_naive",
+      "mae": 211.317,
+      "rmse": 257.156,
+      "mape_percent": 7.86,
+      "n": 956
+    },
+    {
+      "horizon_days": 7,
+      "crop": "Wheat",
+      "model": "xgboost_blend",
+      "mae": 37.394,
+      "rmse": 69.196,
+      "mape_percent": 1.424,
+      "n": 956
+    },
+    {
+      "horizon_days": 14,
+      "crop": "ALL",
+      "model": "naive",
+      "mae": 170.626,
+      "rmse": 301.562,
+      "mape_percent": 8.499,
+      "n": 8650
+    },
+    {
+      "horizon_days": 14,
+      "crop": "ALL",
+      "model": "seasonal_naive",
+      "mae": 695.191,
+      "rmse": 939.791,
+      "mape_percent": 32.017,
+      "n": 8650
+    },
+    {
+      "horizon_days": 14,
+      "crop": "ALL",
+      "model": "xgboost_blend",
+      "mae": 173.124,
+      "rmse": 291.675,
+      "mape_percent": 8.536,
+      "n": 8650
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Mustard",
+      "model": "naive",
+      "mae": 146.161,
+      "rmse": 221.634,
+      "mape_percent": 2.37,
+      "n": 994
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Mustard",
+      "model": "seasonal_naive",
+      "mae": 758.666,
+      "rmse": 922.857,
+      "mape_percent": 12.006,
+      "n": 994
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Mustard",
+      "model": "xgboost_blend",
+      "mae": 153.31,
+      "rmse": 220.085,
+      "mape_percent": 2.525,
+      "n": 994
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Onion",
+      "model": "naive",
+      "mae": 273.942,
+      "rmse": 426.286,
+      "mape_percent": 11.262,
+      "n": 2934
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Onion",
+      "model": "seasonal_naive",
+      "mae": 1037.662,
+      "rmse": 1280.439,
+      "mape_percent": 41.555,
+      "n": 2934
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Onion",
+      "model": "xgboost_blend",
+      "mae": 276.493,
+      "rmse": 415.632,
+      "mape_percent": 11.343,
+      "n": 2934
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Paddy",
+      "model": "naive",
+      "mae": 59.02,
+      "rmse": 173.692,
+      "mape_percent": 2.165,
+      "n": 870
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Paddy",
+      "model": "seasonal_naive",
+      "mae": 221.644,
+      "rmse": 364.09,
+      "mape_percent": 8.629,
+      "n": 870
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Paddy",
+      "model": "xgboost_blend",
+      "mae": 66.142,
+      "rmse": 166.917,
+      "mape_percent": 2.488,
+      "n": 870
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Potato",
+      "model": "naive",
+      "mae": 146.576,
+      "rmse": 241.641,
+      "mape_percent": 11.828,
+      "n": 2901
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Potato",
+      "model": "seasonal_naive",
+      "mae": 628.003,
+      "rmse": 788.961,
+      "mape_percent": 44.167,
+      "n": 2901
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Potato",
+      "model": "xgboost_blend",
+      "mae": 144.092,
+      "rmse": 224.951,
+      "mape_percent": 11.599,
+      "n": 2901
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Wheat",
+      "model": "naive",
+      "mae": 52.916,
+      "rmse": 97.266,
+      "mape_percent": 2.018,
+      "n": 951
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Wheat",
+      "model": "seasonal_naive",
+      "mae": 210.432,
+      "rmse": 254.78,
+      "mape_percent": 7.839,
+      "n": 951
+    },
+    {
+      "horizon_days": 14,
+      "crop": "Wheat",
+      "model": "xgboost_blend",
+      "mae": 61.351,
+      "rmse": 101.825,
+      "mape_percent": 2.343,
+      "n": 951
+    },
+    {
+      "horizon_days": 30,
+      "crop": "ALL",
+      "model": "naive",
+      "mae": 256.535,
+      "rmse": 403.777,
+      "mape_percent": 12.739,
+      "n": 8538
+    },
+    {
+      "horizon_days": 30,
+      "crop": "ALL",
+      "model": "seasonal_naive",
+      "mae": 716.913,
+      "rmse": 972.189,
+      "mape_percent": 32.134,
+      "n": 8538
+    },
+    {
+      "horizon_days": 30,
+      "crop": "ALL",
+      "model": "xgboost_blend",
+      "mae": 255.659,
+      "rmse": 386.232,
+      "mape_percent": 12.562,
+      "n": 8538
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Mustard",
+      "model": "naive",
+      "mae": 236.897,
+      "rmse": 324.214,
+      "mape_percent": 3.785,
+      "n": 999
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Mustard",
+      "model": "seasonal_naive",
+      "mae": 842.682,
+      "rmse": 999.134,
+      "mape_percent": 13.179,
+      "n": 999
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Mustard",
+      "model": "xgboost_blend",
+      "mae": 226.311,
+      "rmse": 301.969,
+      "mape_percent": 3.655,
+      "n": 999
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Onion",
+      "model": "naive",
+      "mae": 425.509,
+      "rmse": 583.174,
+      "mape_percent": 18.162,
+      "n": 2919
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Onion",
+      "model": "seasonal_naive",
+      "mae": 1070.428,
+      "rmse": 1328.426,
+      "mape_percent": 41.961,
+      "n": 2919
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Onion",
+      "model": "xgboost_blend",
+      "mae": 419.968,
+      "rmse": 559.766,
+      "mape_percent": 17.731,
+      "n": 2919
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Paddy",
+      "model": "naive",
+      "mae": 72.939,
+      "rmse": 184.622,
+      "mape_percent": 2.786,
+      "n": 792
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Paddy",
+      "model": "seasonal_naive",
+      "mae": 200.772,
+      "rmse": 337.517,
+      "mape_percent": 7.944,
+      "n": 792
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Paddy",
+      "model": "xgboost_blend",
+      "mae": 88.745,
+      "rmse": 182.558,
+      "mape_percent": 3.471,
+      "n": 792
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Potato",
+      "model": "naive",
+      "mae": 194.482,
+      "rmse": 291.093,
+      "mape_percent": 15.988,
+      "n": 2892
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Potato",
+      "model": "seasonal_naive",
+      "mae": 621.043,
+      "rmse": 782.348,
+      "mape_percent": 43.207,
+      "n": 2892
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Potato",
+      "model": "xgboost_blend",
+      "mae": 194.911,
+      "rmse": 274.036,
+      "mape_percent": 15.688,
+      "n": 2892
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Wheat",
+      "model": "naive",
+      "mae": 97.61,
+      "rmse": 154.064,
+      "mape_percent": 3.77,
+      "n": 936
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Wheat",
+      "model": "seasonal_naive",
+      "mae": 213.156,
+      "rmse": 255.08,
+      "mape_percent": 7.975,
+      "n": 936
+    },
+    {
+      "horizon_days": 30,
+      "crop": "Wheat",
+      "model": "xgboost_blend",
+      "mae": 103.498,
+      "rmse": 161.326,
+      "mape_percent": 3.984,
+      "n": 936
+    }
+  ],
+  "forecast_rows": 153,
+  "forecast_origin_min": "2025-10-24",
+  "forecast_origin_max": "2026-12-03",
+  "forecast_target_min": "2025-10-31",
+  "forecast_target_max": "2027-01-02",
+  "interval": "10th-90th percentile of pooled backtest residuals by crop+horizon"
+}

@@ -1,0 +1,31 @@
+# Render Blueprint — free-tier FastAPI backend.
+# Create the service from this file (Render Dashboard -> New -> Blueprint),
+# then fill the sync:false environment variables in the dashboard.
+# Data lives in external Postgres (Neon recommended); the seed import in the
+# start command is a no-op once the database is populated.
+services:
+  - type: web
+    name: fasal-bhav-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python scripts/seed.py import --if-empty && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
+      - key: ENVIRONMENT
+        value: production
+      - key: AUTO_CREATE_TABLES
+        value: "false"
+      # Neon/Supabase Postgres connection string (secret; set in dashboard).
+      - key: DATABASE_URL
+        sync: false
+      # Exact frontend origin(s), comma-separated, no trailing slash.
+      # Example: https://fasal-bhav.vercel.app
+      - key: CORS_ORIGINS
+        sync: false
+      # Optional; only needed for official Agmarknet backfill/live pulls.
+      - key: DATA_GOV_IN_API_KEY
+        sync: false
